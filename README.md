@@ -6,7 +6,7 @@ Turn a Sphero R2-D2 toy into a physical status indicator for [Claude](https://cl
 
 <img src="media/r2d2_buddy.jpg" width="400" alt="Claude R2D2 Buddy">
 
-> 📹 [Demo video](media/r2d2_buddy.mov)
+https://github.com/user-attachments/assets/fcc4098f-7bdc-48ee-8253-63602be982d3
 
 When Claude is **working**, R2-D2 chirps and looks around with a blue glow. When Claude **needs your approval** for a tool call, R2-D2 gets impatient with an orange alert. When Claude **finishes**, R2-D2 chatters happily in white. All driven by a tiny ESP32-C6 bridging Claude Desktop's Hardware Buddy feature to the R2-D2 over BLE.
 
