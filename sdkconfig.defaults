@@ -1,0 +1,15 @@
+# Bluetooth: enable NimBLE host only (required for ESP32-C6, no classic BT)
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+
+# Roles
+CONFIG_BT_NIMBLE_ROLE_CENTRAL=y
+CONFIG_BT_NIMBLE_ROLE_PERIPHERAL=y
+CONFIG_BT_NIMBLE_ROLE_BROADCASTER=y
+CONFIG_BT_NIMBLE_ROLE_OBSERVER=y
+
+# Max 2 simultaneous connections (one Claude, one R2-D2)
+CONFIG_BT_NIMBLE_MAX_CONNECTIONS=2
+
+# NimBLE log level (1=error, 2=warn, 3=info, 4=debug)
+CONFIG_BT_NIMBLE_LOG_LEVEL=3
