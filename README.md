@@ -153,7 +153,7 @@ Animation IDs used: `0` idle, `3` alert, `4` sad, `7` happy, `13` chatty.
 ## Acknowledgements
 
 - [Claude Desktop Buddy](https://github.com/anthropics/claude-desktop-buddy) — Anthropic's original hardware design and Hardware Buddy feature reference
-- [freer2](https://github.com/njbernstein/freer2) — R2-D2 BLE protocol reverse engineering (UUIDs, magic handshake, Sphero V2 packet format)
+- [freer2](https://github.com/astagi/freer2) — R2-D2 BLE protocol reverse engineering (UUIDs, magic handshake, Sphero V2 packet format)
 - [Espressif ESP-IDF](https://github.com/espressif/esp-idf) — ESP32 SDK with NimBLE
 
 ## License
